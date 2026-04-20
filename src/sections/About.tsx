@@ -37,27 +37,32 @@ export function About() {
                   sectionVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
                 }`}
               >
-                I'm a graphic designer with a passion for music and visual culture. 
-                I help artists and brands find their voice through bold typography 
-                and striking imagery.
+                I’m a graphic designer and visual storyteller based in Lagos, Nigeria, 
+                with over five years of experience crafting bold typography and striking 
+                imagery that help artists and brands find their authentic voice.
               </p>
               <p 
                 className={`transition-all duration-700 delay-200 ${
                   sectionVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
                 }`}
               >
-                With over 5 years of experience, I blend traditional design principles 
-                with modern digital trends. My work spans album covers, brand identities, 
-                and editorial design—always with a focus on creating memorable visual 
-                experiences.
+                My work blends timeless design principles with contemporary digital trends 
+                across album covers, brand identities, and editorial projects. I’ve had the 
+                privilege of partnering with notable clients such as Jutech — a multi-disciplinary 
+                construction company, where I developed their full brand identity; 
+                REDMUR Digitals — an e-company connecting brands with wider audiences through strategic marketing; 
+                and talented musicians Lawly Cho and Feychi, with whom I’ve collaborated closely on multiple projects, 
+                creating memorable visual experiences for their music.
               </p>
               <p 
                 className={`transition-all duration-700 delay-300 ${
                   sectionVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
                 }`}
               >
-                Based in Lagos, Nigeria, I collaborate with clients worldwide who value 
-                creativity, attention to detail, and designs that make an impact.
+                Passionate about music and visual culture, I create designs that don’t just look good 
+                — they connect emotionally, inspire, and leave a lasting cultural impact. 
+                I collaborate with visionary clients worldwide who value creativity, precision, 
+                and work that truly resonates.
               </p>
             </div>
 
@@ -94,7 +99,7 @@ export function About() {
                 <img
                   src="/images/profile-1.jpg"
                   alt="Akagha at work"
-                  className="w-full aspect-[4/3] object-cover"
+                  className="w-full aspect-[4/5] object-cover"
                 />
                 {/* Subtle overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent" />
