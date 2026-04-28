@@ -44,7 +44,7 @@ export function Contact() {
     email: formData.email,
     service: selectedService?.name || "",
     package: selectedTier?.name || "",
-    price: selectedTier?.price ? `#${selectedTier.price}` : "",
+    price: selectedTier?.usdPrice || "",
     message: formData.message,
   };
 
@@ -205,11 +205,13 @@ export function Contact() {
                             {tier.description}
                           </p>
                         </div>
-                        <span className={`font-heading text-2xl font-bold ${
-                          formData.tier === tier.id ? 'text-orange' : 'text-foreground'
-                        }`}>
-                          #{tier.price}
-                        </span>
+                        <div className="flex items-baseline gap-1">
+                          <span className={`font-heading text-2xl font-bold ${
+                            formData.tier === tier.id ? 'text-orange' : 'text-foreground'
+                          }`}>
+                            {tier.usdPrice}
+                          </span>
+                        </div>
                       </button>
                     ))}
                   </div>
@@ -267,7 +269,9 @@ export function Contact() {
                 </h4>
                 <div className="flex items-baseline justify-between mb-4">
                   <span className="font-heading text-2xl text-foreground">{selectedTier.name}</span>
-                  <span className="font-heading text-3xl text-orange font-bold">#{selectedTier.price}</span>
+                  <div className="flex items-baseline gap-1">
+                    <span className="font-heading text-3xl text-orange font-bold">{selectedTier.usdPrice}</span>
+                  </div>
                 </div>
                 <ul className="space-y-2">
                   {selectedTier.features.map((feature, index) => (

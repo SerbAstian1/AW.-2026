@@ -54,7 +54,8 @@ export const services: Service[] = [
       {
         id: 'Bronze Pack',
         name: 'Bronze Pack',
-        price: 150000,
+        price: 150,
+        usdPrice: '$150',
         description: 'Perfect for startups and small businesses',
         features: [
           '2-3 logo concept',
@@ -69,7 +70,8 @@ export const services: Service[] = [
       {
         id: 'Silver Pack',
         name: 'Silver Pack',
-        price: 450000,
+        price: 350,
+        usdPrice: '$350',
         description: 'Ideal for growing brands',
         features: [
           '4-6 logo concepts',
@@ -86,7 +88,8 @@ export const services: Service[] = [
       {
         id: 'Gold Pack',
         name: 'Gold Pack',
-        price: 750000,
+        price: 550,
+        usdPrice: '$550',
         description: 'Complete brand system',
         features: [
           '8+ logo concepts',
@@ -102,7 +105,8 @@ export const services: Service[] = [
       {
         id: 'Logo Only',
         name: 'Logo Only',
-        price: 50000,
+        price: 40,
+        usdPrice: '$40',
         description: 'Perfect for small businesses/individuals',
         features: [
           '3 logo concept',
@@ -121,7 +125,8 @@ export const services: Service[] = [
       {
         id: 'Basic Cover',
         name: 'Basic Cover',
-        price: 25000,
+        price: 20,
+        usdPrice: '$20',
         description: 'Simple and effective design',
         features: [
           '1 concept design',
@@ -134,7 +139,8 @@ export const services: Service[] = [
       {
         id: 'Standard Cover (EP)',
         name: 'Standard Cover (EP)',
-        price: 50000,
+        price: 50,
+        usdPrice: '$50',
         description: 'Enhanced visual composition',
         features: [
           '2 concepts',
@@ -148,7 +154,8 @@ export const services: Service[] = [
       {
         id: 'Premium Cover',
         name: 'Premium Cover',
-        price: 125000,
+        price: 100,
+        usdPrice: '$100',
         description: 'Cinematic advanced design',
         features: [
           '3+ concepts',

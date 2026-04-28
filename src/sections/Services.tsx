@@ -114,7 +114,7 @@ function ServiceAccordion({ service, isExpanded, onToggle, index }: ServiceAccor
                 </h4>
                 <div className="flex items-baseline gap-1">
                   <span className="text-orange font-heading text-4xl font-bold">
-                    #{tier.price}
+                    {tier.usdPrice}
                   </span>
                 </div>
                 <p className="text-muted-foreground text-sm mt-2">

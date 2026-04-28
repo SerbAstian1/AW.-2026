@@ -10,6 +10,7 @@ export interface ServiceTier {
   id: string;
   name: string;
   price: number;
+  usdPrice: string;
   description: string;
   features: string[];
 }
