@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Hero } from '@/sections/Hero';
 import { Projects, Lightbox } from '@/sections/Projects';
 import { Services } from '@/sections/Services';
@@ -58,6 +59,8 @@ function App() {
         onNext={() => nextImage(projects.length)}
         onPrev={() => prevImage(projects.length)}
       />
+      
+      <Analytics />
     </div>
   );
 }
